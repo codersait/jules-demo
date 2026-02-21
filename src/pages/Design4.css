@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Nunito+Sans:wght@300;400;600;700;800&display=swap');
+
+:root {
+  --d4-bg: #fffbf5;
+  --d4-primary: #ea580c;
+  --d4-secondary: #fcd34d;
+  --d4-text: #431407;
+  --d4-light: #fff7ed;
+  --d4-accent: #fdba74;
+}
+
+.design-4 {
+  font-family: 'Nunito Sans', sans-serif;
+  color: var(--d4-text);
+  background-color: var(--d4-bg);
+  line-height: 1.7;
+}
+
+.design-4 h1, .design-4 h2, .design-4 h3 {
+  font-family: 'Merriweather', serif;
+  color: #7c2d12;
+}
+
+.design-4 .edu-header {
+  background-color: white;
+  padding: 1rem 3rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.design-4 .logo-edu {
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--d4-primary);
+}
+
+.design-4 nav a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: var(--d4-text);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.design-4 .btn-edu-nav {
+  background-color: var(--d4-primary);
+  color: white !important;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.design-4 .btn-edu-nav:hover {
+  background-color: #c2410c;
+}
+
+.design-4 .edu-hero-container {
+  background-color: var(--d4-light);
+  padding: 5rem 2rem;
+  text-align: center;
+  border-bottom: 1px solid var(--d4-accent);
+}
+
+.design-4 .hero-edu h1 {
+  font-size: 3.5rem;
+  color: #7c2d12;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.design-4 .hero-edu p {
+  font-size: 1.3rem;
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+  color: #9a3412;
+}
+
+.design-4 .btn {
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.design-4 .btn-primary {
+  background-color: var(--d4-primary);
+  color: white;
+}
+
+.design-4 .btn-secondary {
+  background-color: white;
+  color: var(--d4-primary);
+  border: 2px solid var(--d4-primary);
+}
+
+.design-4 .edu-section {
+  padding: 5rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.design-4 .bg-white { background-color: white; }
+.design-4 .bg-light { background-color: var(--d4-light); }
+.design-4 .bg-accent { background-color: #ffedd5; }
+.design-4 .bg-primary { background-color: var(--d4-primary); color: white; }
+.design-4 .bg-primary h2, .design-4 .bg-primary p, .design-4 .bg-primary h3 { color: white; }
+
+.design-4 .section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.design-4 .section-title span {
+  display: block;
+  color: var(--d4-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.design-4 .section-title h2 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+/* Grids */
+.design-4 .skills-grid, .design-4 .studies-grid, .design-4 .blog-grid, .design-4 .testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  width: 100%;
+}
+
+.design-4 .testimonial-card, .design-4 .study-card, .design-4 .blog-card, .design-4 .skill-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f3f4f6;
+  transition: transform 0.2s;
+}
+
+.design-4 .skill-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.design-4 .skill-category {
+  color: #78716c;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.design-4 .skill-card:hover, .design-4 .study-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.design-4 .study-card a {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: var(--d4-primary);
+  text-decoration: none;
+  font-weight: 700;
+  border-bottom: 2px solid transparent;
+}
+.design-4 .study-card a:hover {
+  border-bottom-color: var(--d4-primary);
+}
+
+.design-4 .testimonial-card .author {
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--d4-primary);
+  font-style: italic;
+}
+
+.design-4 .blog-card .blog-date {
+  color: #a8a29e;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+.design-4 .blog-card .read-more {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--d4-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.design-4 footer {
+  background-color: #2e1065; /* Dark purple for contrast */
+  color: #e9d5ff;
+  padding: 4rem 2rem;
+}
+
+.design-4 .footer-content {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 0 auto 3rem;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.design-4 footer h3 { color: white; margin-bottom: 1rem; }
+.design-4 footer h4 { color: #fcd34d; text-transform: uppercase; margin-bottom: 1rem; }
+
+.design-4 footer a {
+  display: block;
+  color: #e9d5ff;
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+}
+
+.design-4 .copyright {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.9rem;
+}
+
+.design-4 input, .design-4 textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #fed7aa;
+  border-radius: 8px;
+  background-color: #fff7ed;
+  font-family: inherit;
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+}
+
+.design-4 input:focus, .design-4 textarea:focus {
+  outline: none;
+  border-color: var(--d4-primary);
+  background-color: white;
+}
+
+.design-4 button[type="submit"] {
+  width: 100%;
+  margin-top: 0.5rem;
+}

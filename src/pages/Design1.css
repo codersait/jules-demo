@@ -1,0 +1,137 @@
+:root {
+  --d1-bg: #f9fafb;
+  --d1-text: #1f2937;
+  --d1-primary: #3b82f6;
+  --d1-secondary: #6366f1;
+  --d1-accent: #f472b6;
+}
+
+.design-1 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: var(--d1-text);
+  background-color: var(--d1-bg);
+  line-height: 1.6;
+}
+
+.design-1 .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+}
+
+.design-1 .logo {
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.design-1 nav a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: var(--d1-text);
+  font-weight: 500;
+}
+
+.design-1 .btn-nav {
+  padding: 0.5rem 1.5rem;
+  background-color: var(--d1-text);
+  color: white;
+  border-radius: 99px;
+}
+
+.design-1 main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.design-1 section {
+  padding: 6rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.design-1 h1, .design-1 h2, .design-1 h3 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.design-1 .hero-modern {
+  text-align: center;
+  padding: 8rem 0;
+}
+
+.design-1 .hero-modern h1 {
+  font-size: 4.5rem;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(to right, var(--d1-primary), var(--d1-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.design-1 .hero-modern p {
+  font-size: 1.25rem;
+  color: #4b5563;
+  max-width: 600px;
+  margin: 0 auto 3rem;
+}
+
+.design-1 .hero-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.design-1 .btn {
+  padding: 1rem 2rem;
+  border-radius: 99px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.design-1 .btn-primary {
+  background-color: var(--d1-primary);
+  color: white;
+}
+
+.design-1 .btn-secondary {
+  background-color: #e5e7eb;
+  color: var(--d1-text);
+}
+
+.design-1 .skills-grid, .design-1 .studies-grid, .design-1 .blog-grid, .design-1 .testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.design-1 .skill-card, .design-1 .study-card, .design-1 .blog-card, .design-1 .testimonial-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.design-1 footer {
+  text-align: center;
+  padding: 4rem;
+  color: #9ca3af;
+}
+
+/* Form Styles */
+.design-1 .contact-form, .design-1 .newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.design-1 input, .design-1 textarea {
+  padding: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-family: inherit;
+}

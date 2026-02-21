@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --d2-bg: #1e1e1e;
+  --d2-text: #d4d4d4;
+  --d2-green: #4caf50;
+  --d2-blue: #569cd6;
+  --d2-purple: #c586c0;
+  --d2-orange: #ce9178;
+}
+
+.design-2 {
+  font-family: 'Fira Code', monospace;
+  background-color: var(--d2-bg);
+  color: var(--d2-text);
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.design-2 .terminal-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background-color: #252526;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.design-2 .terminal-header {
+  background-color: #333;
+  padding: 10px 15px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.design-2 .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.design-2 .red { background-color: #ff5f56; }
+.design-2 .yellow { background-color: #ffbd2e; }
+.design-2 .green { background-color: #27c93f; }
+
+.design-2 .title {
+  margin-left: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.design-2 nav {
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #333;
+}
+
+.design-2 nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+  padding: 0;
+}
+
+.design-2 nav a {
+  color: var(--d2-blue);
+  text-decoration: none;
+}
+
+.design-2 nav a:hover {
+  text-decoration: underline;
+}
+
+.design-2 main {
+  padding: 2rem;
+}
+
+.design-2 h1 {
+  color: var(--d2-green);
+}
+
+.design-2 h2 {
+  color: var(--d2-purple);
+  margin-bottom: 1.5rem;
+}
+
+.design-2 .hero-terminal h1 {
+  font-size: 2.5rem;
+}
+
+.design-2 .hero-terminal p {
+  color: var(--d2-orange);
+  font-size: 1.2rem;
+}
+
+.design-2 .code-block {
+  margin-bottom: 3rem;
+  border-left: 2px solid #444;
+  padding-left: 1.5rem;
+}
+
+.design-2 .btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border: 1px solid var(--d2-green);
+  color: var(--d2-green);
+  text-decoration: none;
+  margin-top: 1rem;
+  transition: all 0.3s;
+}
+
+.design-2 .btn:hover {
+  background-color: rgba(76, 175, 80, 0.1);
+}
+
+.design-2 footer {
+  padding: 1rem 2rem;
+  border-top: 1px solid #333;
+  text-align: right;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.design-2 .skill-card, .design-2 .study-card, .design-2 .testimonial-card {
+  background-color: #2d2d2d;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.design-2 input, .design-2 textarea {
+  background-color: #1e1e1e;
+  border: 1px solid #444;
+  color: var(--d2-text);
+  font-family: 'Fira Code', monospace;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+}
